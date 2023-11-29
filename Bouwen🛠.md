@@ -26,6 +26,8 @@ Dit bracht ook weer problemen met zich mee namelijk; de markdown werd veranderd 
 
 ![image](https://github.com/Demivdm/i-love-web-app/assets/112861166/85362e6e-067a-4641-98b1-55c284fcebe4)
 
+Daarna ben ik terug gegaan naar de astro datocms guide. Daar viel het me op dat ze achter de query (markdown = true) hadden staan. Dit heb ik bij mijn query gezet, en toen werd de markdown geparst. Vervolgens liep ik weer tegen hetzelfde probleem aan dat alle tags nu op de pagina getoond worden.
+
 ### Bronnen
 
 https://docs.astro.build/en/guides/cms/datocms/
