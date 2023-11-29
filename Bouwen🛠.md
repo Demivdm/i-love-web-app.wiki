@@ -25,3 +25,7 @@ export function parseMarkdown(markdown) {
 Dit bracht ook weer problemen met zich mee namelijk; de markdown werd veranderd in html, maar nu wordt de html niet geparst en heb ik h2 om mijn tekst heen staan.
 
 ![image](https://github.com/Demivdm/i-love-web-app/assets/112861166/85362e6e-067a-4641-98b1-55c284fcebe4)
+
+### Bronnen
+
+https://docs.astro.build/en/guides/cms/datocms/
