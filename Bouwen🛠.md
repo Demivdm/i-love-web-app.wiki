@@ -4,4 +4,24 @@ Het eerste probleem waar ik tegenaan liep is dat de data niet werd opgehaald. Di
 
 Vervolgens was het gelukt om de data op te halen maar toen kreeg ik de losse markdown. Het lijkt erop dat de markdown door astro niet wordt geparst omdat het niet in een md file zit. Ik kan de data niet in een md file inladen omdat ik daar geen javascript kan gebruiken om de data mee op te halen.
 
-Als oplossing heb ik gekeken naar de remark library. Omdat het veel werk is om zelf een functie te schrijven om de markdown te laten parsen heb ik gekozen voor de remark library. Astro raadt zelf deze library ook aan. 
+Als oplossing heb ik gekeken naar de remark library. Omdat het veel werk is om zelf een functie te schrijven om de markdown te laten parsen heb ik gekozen voor de remark library. Astro raadt zelf deze library ook aan. Er is een functie binnen de library die niet werkte waardoor ik niet verder kon.
+
+Op dit punt heb ik ervoor gekozen om zelf de functie proberen te schrijven.
+
+```js
+// utils/markdown.js
+export function parseMarkdown(markdown) {
+  // van de hashtags een h2 maken
+  markdown = markdown.replace(/## (.+)/g, "<h2>$1</h2>");
+
+  // enter toevoegen
+  markdown = markdown.replace(/(.+)\n/g, "$1<br>");
+
+  return markdown;
+}
+
+```
+
+Dit bracht ook weer problemen met zich mee namelijk; de markdown werd veranderd in html, maar nu wordt de html niet geparst en heb ik <h2> om mijn tekst heen staan.
+
+![image](https://github.com/Demivdm/i-love-web-app/assets/112861166/85362e6e-067a-4641-98b1-55c284fcebe4)
