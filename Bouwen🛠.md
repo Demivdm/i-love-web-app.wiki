@@ -28,6 +28,12 @@ Dit bracht ook weer problemen met zich mee namelijk; de markdown werd veranderd 
 
 Daarna ben ik terug gegaan naar de astro datocms guide. Daar viel het me op dat ze achter de query (markdown = true) hadden staan. Dit heb ik bij mijn query gezet, en toen werd de markdown geparst. Vervolgens liep ik weer tegen hetzelfde probleem aan dat alle tags nu op de pagina getoond worden.
 
+Het volgende probleem was dat er nu html tags op de pagina stonden. Ik heb geprobeerd verschillende functies te schrijven om dit probleem op te lossen. Daarnaast heb ik het probleem met klasgenoten besproken. Er waren ook anderen klasgenoten die tegen hetzelfde probleem aanliepen. Het bleek dat ik nog een stukje extra code nodig had om de code om te zetten. Dit werkte voornamelijk bij vue zo. 
+
+Vervolgens heb ik de documentatie van Astro opgezocht. En het blijkt dat directe mdx bestanden wel automatisch worden geparsed, maar opgehaalde data doet dat niet. Hiervoor is nog een library nodig. Ik heb op de website van Astro gekeken en zij geven aan dat ze de marked library aanraden. 
+
 ### Bronnen
 
 https://docs.astro.build/en/guides/cms/datocms/
+https://stackoverflow.com/questions/76124391/convert-markdown-to-html-in-astro
+\https://docs.astro.build/en/guides/markdown-content/#fetching-remote-markdown
