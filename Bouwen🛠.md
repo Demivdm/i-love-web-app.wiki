@@ -30,7 +30,36 @@ Daarna ben ik terug gegaan naar de astro datocms guide. Daar viel het me op dat 
 
 Het volgende probleem was dat er nu html tags op de pagina stonden. Ik heb geprobeerd verschillende functies te schrijven om dit probleem op te lossen. Daarnaast heb ik het probleem met klasgenoten besproken. Er waren ook anderen klasgenoten die tegen hetzelfde probleem aanliepen. Het bleek dat ik nog een stukje extra code nodig had om de code om te zetten. Dit werkte voornamelijk bij vue zo. 
 
-Vervolgens heb ik de documentatie van Astro opgezocht. En het blijkt dat directe mdx bestanden wel automatisch worden geparsed, maar opgehaalde data doet dat niet. Hiervoor is nog een library nodig. Ik heb op de website van Astro gekeken en zij geven aan dat ze de marked library aanraden. 
+Vervolgens heb ik de documentatie van Astro opgezocht. En het blijkt dat directe mdx bestanden wel automatisch worden geparsed, maar opgehaalde data doet dat niet. Hiervoor is nog een library nodig. Ik heb op de website van Astro gekeken en zij geven aan dat ze de marked library aanraden.
+
+Hierna heb ik de marked library geinstalleerd aan de hand van npm install marked. Op het begin leek er niet veel veranderd te zijn maar dat kwam omdat ik mijn code moest aanpassen zodat het door de library werd gehaald.  
+Eerst gebruikte ik de onderstaande code om de data op te halen. 
+
+```js
+ const json = await response.json();
+ const data = json.data.allBlogposts;
+```
+De onderstaande code was het voorbeeld wat ik heb gevonden op de pagina van Astro.
+```
+import { marked } from 'marked';
+const response = await fetch('https://raw.githubusercontent.com/wiki/adam-p/markdown-here/Markdown-Cheatsheet.md');
+const markdown = await response.text();
+const content = marked.parse(markdown);
+```
+De fetch naar de api deed ik al, het enige wat ik nog moest veranderen was wat er in de variabele markdown stond. In plaats van text haal ik json op daarom heb ik de code op de volgende manier aangepast.
+
+Ik haal alle data op, dan in de variabele markdownBlog geef ik aan wat er in html veranderd moet worden. Bij de variabel content wordt de marked library ingeroepen om alles binnen markdownBlog te veranderen.
+
+```js
+const { data } = await response.json();
+const markdownBlog = data.allBlogposts[0].blogtext;
+
+const content = marked(markdownBlog);
+```
+
+Nu liep ik tegen een volgend probleem aan. Er was wel wat veranderd maar ik zag ook nog steeds markdown op de pagina staan. Wat me opviel is dat er 1 link was die binnen een a tag stond. Dit werd wel veranderd in html die gerenderd kan worden.
+
+![image](https://github.com/Demivdm/i-love-web-app/assets/112861166/23c3a855-9008-4a9b-97ed-f645e9babdcd)
 
 ### Bronnen
 
