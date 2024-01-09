@@ -61,6 +61,13 @@ Nu liep ik tegen een volgend probleem aan. Er was wel wat veranderd maar ik zag 
 
 ![image](https://github.com/Demivdm/i-love-web-app/assets/112861166/23c3a855-9008-4a9b-97ed-f645e9babdcd)
 
+Toevallig wist ik dat er een optie is binnen Datocms dat je de editor daar in een html editor kan veranderen. Dit heb ik aangepast om te kijken of het op deze manier wel werkte. 
+
+![image](https://github.com/Demivdm/i-love-web-app/assets/112861166/e47813d9-7fff-4ea1-94dc-fc3f91d1d86b)
+
+En op deze manier werkte het wel! Het was niet perse de oplossing die ik zocht maar het functioneert en ziet er goed uit, daarom heb ik besloten om verder gaan met de rest va de pagina.
+
+
 ### Bronnen
 
 https://docs.astro.build/en/guides/cms/datocms/
