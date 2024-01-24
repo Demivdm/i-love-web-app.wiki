@@ -68,8 +68,13 @@ Toevallig wist ik dat er een optie is binnen Datocms dat je de editor daar in ee
 En op deze manier werkte het wel! Het was niet perse de oplossing die ik zocht maar het functioneert en ziet er goed uit, daarom heb ik besloten om verder gaan met de rest va de pagina.
 
 
+## Container queries
+
+Tijdens dit project heb ik gebruik gemaakt van container queries. Door de bron te lezen ben ik erachter gekomen dat ik container-type: inline-size; nodig had naast de standaard @container. 
+
 ### Bronnen
 
 https://docs.astro.build/en/guides/cms/datocms/
 https://stackoverflow.com/questions/76124391/convert-markdown-to-html-in-astro
 \https://docs.astro.build/en/guides/markdown-content/#fetching-remote-markdown
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_container_queries
