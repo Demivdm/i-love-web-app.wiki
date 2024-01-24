@@ -91,6 +91,32 @@ Tijdens dit project heb ik gebruik gemaakt van container queries. Door de bron t
 
 ## Kleuren
 
+### LCH
+
+Het LCH-model, wat staat voor Lightness, Chroma, en Hue, is een kleurruimte dat wordt gebruikt om kleuren te beschrijven. Het is gebaseerd op de perceptie van kleuren door het menselijk oog en is ontworpen om intuïtiever te zijn dan andere kleurmodellen zoals RGB of CMYK.
+
+### Can i use
+
+LCH wordt nog niet op iedere browser ondersteund. 
+
+![image](https://github.com/Demivdm/i-love-web-app/assets/112861166/fbd0604b-a09c-4f36-9d22-127a2cba4fe6)
+
+Daarom heb ik ervoor gekozen om lch alleen te gebruiken wanneer de browser het support. De standaard kleur is voor nu nog een rgb kleur.
+
+```css
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 2rem;
+    height: 4rem;
+    container-type: inline-size;
+    background-color: var(--accent-pink);
+  }
+  @supports (--css: variables) {
+    background-color: var(--enhanced-accent-pink);
+  }
+```
+
 ## Text wrap
 
 Omdat ik in een css wrapped van 2023 had gezien dat er nu text-wrap pretty of balanced is leek me dat leuk om uit te proberen. Vooral omdat mijn blog veel text bevat. 
@@ -99,7 +125,7 @@ Omdat ik in een css wrapped van 2023 had gezien dat er nu text-wrap pretty of ba
 
 Text-wrap wordt op het moment nog niet super goed ondersteund maar omdat het niet van de gebruikerservaring afdoet als het niet werkt heb ik het toch toegepast.
 
-![Uploading image.png…]()
+![image](https://github.com/Demivdm/i-love-web-app/assets/112861166/cba03b99-792d-4670-9524-ad36aa2eecf9)
 
 
 ### Wat doet het
@@ -123,3 +149,4 @@ https://stackoverflow.com/questions/76124391/convert-markdown-to-html-in-astro
 \https://docs.astro.build/en/guides/markdown-content/#fetching-remote-markdown
 https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_container_queries
 https://atmos.style/color-converter/rgb-to-lch
+https://developer.chrome.com/blog/css-wrapped-2023
