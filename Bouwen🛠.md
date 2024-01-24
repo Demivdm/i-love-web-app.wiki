@@ -97,7 +97,14 @@ Omdat ik in een css wrapped van 2023 had gezien dat er nu text-wrap pretty of ba
 
 ### Can i use
 
+Text-wrap wordt op het moment nog niet super goed ondersteund maar omdat het niet van de gebruikerservaring afdoet als het niet werkt heb ik het toch toegepast.
+
+![Uploading image.png…]()
+
+
 ### Wat doet het
+
+text-wrap:pretty; zorgt ervoor dat de tekst mooi wordt afgesneden waardoor het er netter uit ziet.
 
 Dit is de tekst voor text-wrap pretty
 
