@@ -70,7 +70,44 @@ En op deze manier werkte het wel! Het was niet perse de oplossing die ik zocht m
 
 ## Container queries
 
-Tijdens dit project heb ik gebruik gemaakt van container queries. Door de bron te lezen ben ik erachter gekomen dat ik container-type: inline-size; nodig had naast de standaard @container. 
+Tijdens dit project heb ik gebruik gemaakt van container queries. Door de bron te lezen ben ik erachter gekomen dat ik container-type: inline-size; nodig had naast de standaard @container. Het handige van container queries is dat je ook gebruik kan maken van ems.
+
+```css
+.homepage {
+    display: flex;
+    container-type: inline-size;
+  }
+
+ @container (min-width: 50em) {
+    h1 {
+      font-size: 5rem;
+      flex-direction: row;
+      margin: auto;
+      padding: 5rem;
+    }
+  }
+
+```
+
+## Kleuren
+
+## Text wrap
+
+Omdat ik in een css wrapped van 2023 had gezien dat er nu text-wrap pretty of balanced is leek me dat leuk om uit te proberen. Vooral omdat mijn blog veel text bevat. 
+
+### Can i use
+
+### Wat doet het
+
+Dit is de tekst voor text-wrap pretty
+
+![image](https://github.com/Demivdm/i-love-web-app/assets/112861166/e79a3991-ccd4-41ae-b0ca-9a814f28969c)
+
+En dit is de tekst erna 
+
+![image](https://github.com/Demivdm/i-love-web-app/assets/112861166/5613b870-f56f-45c5-91a3-1608ca91224f)
+
+
 
 ### Bronnen
 
@@ -78,3 +115,4 @@ https://docs.astro.build/en/guides/cms/datocms/
 https://stackoverflow.com/questions/76124391/convert-markdown-to-html-in-astro
 \https://docs.astro.build/en/guides/markdown-content/#fetching-remote-markdown
 https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_container_queries
+https://atmos.style/color-converter/rgb-to-lch
