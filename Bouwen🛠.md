@@ -88,6 +88,8 @@ Tijdens dit project heb ik gebruik gemaakt van container queries. Door de bron t
   }
 
 ```
+## Uitprobeersels
+Hieronder staan een aantal dingen die (voor mij) nieuw zijn en ik graag nog een keer wilde uitproberen. 
 
 ## Kleuren
 
