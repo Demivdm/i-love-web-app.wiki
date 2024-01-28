@@ -142,6 +142,20 @@ En dit is de tekst erna
 
 ![image](https://github.com/Demivdm/i-love-web-app/assets/112861166/5613b870-f56f-45c5-91a3-1608ca91224f)
 
+## Principes en conventies
+
+### Componenten
+
+Het gebruik van componenten is zowel een principe als een conventie. Het is een effectieve manier van code schoner houden doordat de index pagina voornamelijk bestaat uit componenten. Daarnaast kunnen componenten goed gebruikt worden op bijvoorbeeld een tweede pagina. In dit geval heb ik een homepage waarop ik een nav heb maar ook een pagina voor de individuele blogs er hier maak ik opnieuw gebruik van mijn nav component.
+
+### Responsive
+
+Responsiveness is een best practice en voegt toe aan de gebruikerservaring. Tegenwoordig zijn er zoveel verschillende apparaten dat het responsive maken van een website een industrie standaard is geworden. Ik heb dit ook gedaan door mobile first te beginnen en door zowel media queries als container queries toe te voegen. 
+
+### Animaties met reduced motion
+### Roles en aria labels
+### Comments
+
 
 
 ### Bronnen
@@ -152,3 +166,4 @@ https://stackoverflow.com/questions/76124391/convert-markdown-to-html-in-astro
 https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_container_queries
 https://atmos.style/color-converter/rgb-to-lch
 https://developer.chrome.com/blog/css-wrapped-2023
+
